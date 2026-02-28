@@ -1,0 +1,148 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+venv*/
+env*/
+
+# Environment variables (IMPORTANT: Contains API keys)
+.env
+.env.local
+.env.production
+.env.*.bak
+
+# Legacy monolithic files (replaced by modular structure)
+0898.py
+0898_formatted.py
+0898_backup.py
+0898_1.py
+0897CBT.py
+0896.py
+0897CBT.py
+example/0898.py
+New folder/0898.py
+New folder/0897CBT.py
+New folder/outline_vpn_handler.py
+
+# Test files
+test_*.py
+quick_*.py
+simple_*.py
+*_test.py
+test*.bat
+
+# Logs
+*.log
+logs/
+log/
+security_critical.log
+security.log
+*.log.*
+
+# Generated images folder (images are generated on-the-fly by the bot)
+images/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.sql (except recreate_*.sql)
+
+# Session files
+*.session
+*.session-journal
+*.session.*
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Temporary files
+temp_line.txt
+temp_*.py
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE specific
+.vscode/
+.idea/
+.lines/
+.swarn/
+
+# OS specific
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# User data files
+test.xlsx
+*.xlsx (except documentation templates)
+my_account.session
+
+# Documentation duplicates (keep main files only)
+*_SUMMARY.md
+*_REPORT.md
+*_GUIDE.md
+*_README.md (except main README.md and README_*.md for sections)
+*_PLAN.md
+*_COMPLETE.md
+IMPLEMENTATION*.md
+ANALYSIS*.md
+VERIFICATION*.md
+PORTFOLIO*.md
+CHANGES*.md
+FILES_COPIED*.md
+*AI_INTEGRATION*.md
+*INTEGRATION_GUIDE*.md
+
+# Backup files
+*_backup.py
+*_clean.txt
+*_old.py
+
+# Deployment scripts (keep but ensure they don't contain secrets)
+*.bat (except install_*.bat)
+start_*.bat
+deploy*.bat
+
+# Media files
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Russian language files (keep in repo but may need review)
+*.txt (if Russian user agreements - may need to be documentation)
+Пользовательское*.txt
+*.doc
+
+# Cloudflare Workers (may contain deployment configs)
+cloudflare-workers/wrangler.toml (except wrangler-validator.toml)
